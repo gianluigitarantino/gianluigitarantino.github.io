@@ -3,33 +3,33 @@
   "pages": {
     "/": {
       "source": "index.html",
-      "fingerprint": "357da0b4dc39fe06833c6e96726e22a0f471e83f73b589787b8a86d1c44f0f88",
-      "lastmod": "2026-07-13"
+      "fingerprint": "b4ccd728b846ada68fbf9080be9e591a6e376ba2aca36034e768037c6a86cab5",
+      "lastmod": "2026-11-27"
     },
     "/en/": {
       "source": "en-home.html",
-      "fingerprint": "dcad0d3366d0383e16bda3d0f586c1b905edd19e84e707a94075cfd1ebd84c92",
-      "lastmod": "2026-07-13"
+      "fingerprint": "77854ff1db09e9b2593ba7867d9e816f0ae5646e586f9dabaf8c70bf4569f19f",
+      "lastmod": "2026-11-27"
     },
     "/architettura/": {
       "source": "architettura.html",
-      "fingerprint": "f91e26baae51f4177a21bfc4b9ce9ade0e1dd369c4d0a3a4bc5e47153ffbe417",
-      "lastmod": "2026-07-15"
+      "fingerprint": "039f28f3f1f99426ad91485b8ee62153703539c641f57a3c161e30cb7bbe4ff4",
+      "lastmod": "2026-11-27"
     },
     "/en/architecture/": {
       "source": "en-architecture.html",
-      "fingerprint": "979cf5ad7b73e4d4c2cf2306e292514fb50eb502d1b38cf782600a2f1e945434",
-      "lastmod": "2026-07-15"
+      "fingerprint": "14c94449c1bfcf4a3b84839e02dc2a8faf7e4cb2e690d99dabf1cb46a20c01bb",
+      "lastmod": "2026-11-27"
     },
     "/interior/": {
       "source": "interior.html",
-      "fingerprint": "a702260cf4d5289adb769cf9582dcd5500b792ae33985d5018a3a4bcb87d5210",
-      "lastmod": "2026-07-14"
+      "fingerprint": "ada0a2b9688e2c7bfc7cca6981577c326b31f7a70e0af7e0763714f3420f6b5b",
+      "lastmod": "2026-11-27"
     },
     "/en/interiors/": {
       "source": "en-interiors.html",
-      "fingerprint": "e7a250b82b16989f4af8574ba392de2d2ae7aa0001f2f3cc05c34101256b14c3",
-      "lastmod": "2026-07-14"
+      "fingerprint": "c100685d3503957dc591327eda29cbe5c2ac66a24ce71bb17f7d70493ec7471a",
+      "lastmod": "2026-11-27"
     },
     "/personale/": {
       "source": "personale.html",
