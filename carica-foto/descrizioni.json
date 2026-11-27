@@ -1,0 +1,176 @@
+{
+  "home": {
+    "01": {
+      "it": "Scala in legno tra pareti curve illuminate dall’alto",
+      "en": "Timber staircase between curved walls lit from above"
+    },
+    "02": {
+      "it": "Cortile con vegetazione e pareti color ocra attraversato da una figura in movimento",
+      "en": "Courtyard with vegetation and ochre walls crossed by a figure in motion"
+    },
+    "03": {
+      "it": "Shakespeare Tower al Barbican di Londra con una donna in abito rosa nella piazza",
+      "en": "Shakespeare Tower at the Barbican in London with a woman in a pink dress in the square"
+    },
+    "04": {
+      "it": "Interno contemporaneo con pareti color terracotta e illuminazione lineare",
+      "en": "Contemporary interior with terracotta walls and linear lighting"
+    },
+    "05": {
+      "it": "Interno con soffitto in legno, pareti materiche e un rettangolo di luce naturale",
+      "en": "Interior with a timber ceiling, textured walls and a rectangle of natural light"
+    },
+    "06": {
+      "it": "Diagonali di rampe e gradini in pietra al Cimitero Monumentale di Parabita",
+      "en": "Diagonal lines of stone stairs and ramps at the Monumental Cemetery of Parabita"
+    },
+    "07": {
+      "it": "Terrazza con piscina dell'hotel Le Capase affacciata sulla vegetazione mediterranea e sul mare",
+      "en": "Pool terrace at Hotel Le Capase overlooking Mediterranean vegetation and the sea"
+    }
+  },
+  "architettura": {
+    "01": {
+      "it": "Curva di nicchie in pietra al Cimitero Monumentale di Parabita",
+      "en": "Curving wall of stone niches at the Monumental Cemetery of Parabita"
+    },
+    "02": {
+      "it": "Facciata intonacata con scala esterna e balcone a I Tre Bacili",
+      "en": "Rendered façade with an external staircase and balcony at I Tre Bacili"
+    },
+    "03": {
+      "it": "Dettaglio di facciate brutaliste al Barbican Estate di Londra",
+      "en": "Detail of Brutalist façades at the Barbican Estate in London"
+    },
+    "04": {
+      "it": "Scala elicoidale bianca con corrimano metallico, vista dall’alto a Spazio Sale",
+      "en": "White spiral staircase with a metal handrail, seen from above at Spazio Sale"
+    },
+    "05": {
+      "it": "Spazio pubblico e volumi del Barbican Estate a Londra",
+      "en": "Public space and architectural volumes at the Barbican Estate in London"
+    },
+    "06": {
+      "it": "Complesso residenziale contemporaneo con balconi e terrazze, visto oltre un parco alberato",
+      "en": "Contemporary residential complex with balconies and terraces beyond a tree-lined park"
+    },
+    "07": {
+      "it": "Volume in laterizio sopra un edificio in pietra chiara al Portello",
+      "en": "Brick volume above a pale stone building at Portello"
+    },
+    "08": {
+      "it": "Loggia azzurra e facciata ocra ricoperta di edera a Combo Milano",
+      "en": "Blue loggia and ivy-covered ochre façade at Combo Milano"
+    },
+    "09": {
+      "it": "Corti in pietra e piscina di I Tre Bacili viste dall’alto",
+      "en": "Elevated view of the stone courtyards and pool at I Tre Bacili"
+    },
+    "10": {
+      "it": "Finestre verticali su una facciata in cemento del Barbican Estate",
+      "en": "Vertical windows on a concrete façade at the Barbican Estate"
+    },
+    "11": {
+      "it": "Edificio per uffici con rivestimento metallico e vetrate, visto d’angolo",
+      "en": "Corner view of a metal-clad office building with glazed façades"
+    },
+    "12": {
+      "it": "Corsia del magazzino di COG con scaffalature blu e arancio",
+      "en": "Warehouse aisle at COG with blue and orange storage racks"
+    },
+    "13": {
+      "it": "Edificio residenziale incorniciato da volumi bassi, con facciata in pietra e pannelli azzurri",
+      "en": "Residential building framed by lower volumes, with stone cladding and blue panels"
+    },
+    "14": {
+      "it": "Vista dal basso della scala di Locale con apertura curva e luce dall’alto",
+      "en": "Upward view of the staircase at Locale, with a curved opening and light from above"
+    },
+    "15": {
+      "it": "Corte in pietra di I Tre Bacili con ombre del pergolato",
+      "en": "Stone courtyard at I Tre Bacili with shadows from the pergola"
+    }
+  },
+  "interior": {
+    "01": {
+      "it": "Sala di Combo Milano con sedute e vetrate affacciate sul verde",
+      "en": "Dining room at Combo Milano with seating and glazing facing greenery"
+    },
+    "02": {
+      "it": "Banco curvo davanti a un arco in pietra al Pollicastro Boutique Hotel",
+      "en": "Curved bar in front of a stone arch at Pollicastro Boutique Hotel"
+    },
+    "03": {
+      "it": "Sala di Al Verde con volta, finestra in asse e pavimento in cementine",
+      "en": "Dining room at Al Verde with a vaulted ceiling, central window and patterned floor tiles"
+    },
+    "04": {
+      "it": "Incontro tra soffitto in legno e finestra nel progetto COIMP",
+      "en": "Junction between the timber ceiling and window in the COIMP project"
+    },
+    "05": {
+      "it": "Ingresso del bar di Villa Raffaella con porta azzurra e pavimento decorato",
+      "en": "Entrance to Villa Raffaella’s bar with a blue door and patterned floor"
+    },
+    "06": {
+      "it": "Camera dai toni chiari con porta vetrata, specchio, nicchie e arredi in legno",
+      "en": "Light-toned bedroom with a glazed door, mirror, niches and wooden furniture"
+    },
+    "07": {
+      "it": "Lampade sferiche e struttura a vista in un interno contemporaneo",
+      "en": "Spherical lights and exposed structure in a contemporary interior"
+    },
+    "08": {
+      "it": "Salone a Copertino con pavimento rosso e finestre laterali",
+      "en": "Reception room in Copertino with red flooring and windows along one side"
+    },
+    "09": {
+      "it": "Vetrata ogivale tra la zona seduta e la corte di I Tre Bacili",
+      "en": "Pointed glazed opening between the seating area and courtyard at I Tre Bacili"
+    },
+    "10": {
+      "it": "Sala esterna di Al Verde con tavoli all’ombra di un pergolato",
+      "en": "Outdoor dining area at Al Verde with tables shaded by a pergola"
+    },
+    "11": {
+      "it": "Vaso nero e bianco in una nicchia tra pareti intonacate e profili curvi",
+      "en": "Black-and-white vase in a niche between plastered walls and curved profiles"
+    },
+    "12": {
+      "it": "Camera del Pollicastro Boutique Hotel con scala diagonale e luce calda",
+      "en": "Room at Pollicastro Boutique Hotel with a diagonal staircase and warm light"
+    },
+    "13": {
+      "it": "Porta in legno aperta sul cortile di Al Verde, con vegetazione in controluce",
+      "en": "Timber door opening towards the courtyard at Al Verde, with backlit greenery"
+    },
+    "14": {
+      "it": "Cucina di Ciripasca Guest House con pensili in legno e basi grigie",
+      "en": "Kitchen at Ciripasca Guest House with timber wall units and grey cabinets"
+    },
+    "15": {
+      "it": "Grande finestra ad arco con sedute affacciate sul verde",
+      "en": "Large arched window with seating overlooking greenery"
+    },
+    "16": {
+      "it": "Loggia di Villa Raffaella con colonne, sedute e vista sul mare",
+      "en": "Villa Raffaella’s loggia with columns, seating and a view of the sea"
+    },
+    "17": {
+      "it": "Vano doccia di I Tre Bacili illuminato da un lucernario",
+      "en": "Shower at I Tre Bacili lit by a skylight"
+    },
+    "18": {
+      "it": "Porta in asse verso la cucina e credenza in legno in un’abitazione a Copertino",
+      "en": "Doorway framing the kitchen beside a timber dresser in a home in Copertino"
+    },
+    "19": {
+      "it": "Angolo di I Tre Bacili con seduta bassa e luce laterale",
+      "en": "Seating corner at I Tre Bacili with low furniture and side light"
+    },
+    "20": {
+      "it": "Camera dai toni chiari con letto, panca in legno, nicchie e grandi archi intonacati",
+      "en": "Light-toned bedroom with a bed, wooden bench, niches and broad plastered arches"
+    }
+  }
+}
