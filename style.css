@@ -171,7 +171,25 @@ img { max-width: 100%; }
   display: none;
 }
 .custom-cursor.active { width: 20px; height: 20px; background-color: var(--accent); border-color: transparent; opacity: 0.7; }
-.custom-cursor.directional { width: 20px; height: 14px; border-radius: 999px; background: transparent; }
+.custom-cursor.directional {
+  --cursor-fill: var(--ink);
+  --cursor-dot: var(--paper);
+  width: 20px;
+  height: 14px;
+  border-radius: 999px;
+  border-color: transparent;
+  background: transparent;
+  opacity: 1;
+}
+.custom-cursor.directional::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  background-color: var(--cursor-fill);
+  opacity: 0.85;
+  transition: background-color 0.18s ease;
+}
 .custom-cursor.directional.left { transform: translate(-50%, -50%) translateX(-2px); }
 .custom-cursor.directional.right { transform: translate(-50%, -50%) translateX(2px); }
 .custom-cursor.directional.left::after, .custom-cursor.directional.right::after {
@@ -180,12 +198,24 @@ img { max-width: 100%; }
   top: 50%;
   width: 4px;
   height: 4px;
-  background: var(--accent);
+  background-color: var(--cursor-dot);
   border-radius: 50%;
   transform: translateY(-50%);
+  transition: background-color 0.18s ease;
 }
 .custom-cursor.directional.left::after { left: 1px; }
 .custom-cursor.directional.right::after { right: 1px; }
+.directional-pixels { display: none; }
+.custom-cursor.directional.pixel-adapted .directional-pixels {
+  position: absolute;
+  inset: -1px;
+  width: 20px;
+  height: 14px;
+  border-radius: inherit;
+  display: block;
+}
+.custom-cursor.directional.pixel-adapted::before,
+.custom-cursor.directional.pixel-adapted::after { visibility: hidden; }
 
 .content-page {
   flex: 1 1 70%;
@@ -267,5 +297,6 @@ body.scroll-mode .slide-frame { flex: 0 0 auto !important; height: auto; margin-
 body.scroll-mode .slide { height: auto; }
 
 @media (prefers-reduced-motion: reduce) {
-  .slides, .custom-cursor, .custom-cursor.directional { transition: none !important; }
+  .slides, .custom-cursor, .custom-cursor.directional,
+  .custom-cursor.directional::before, .custom-cursor.directional::after { transition: none !important; }
 }
