@@ -1,8 +1,329 @@
 {
   "_version": 1,
-  "home": {},
-  "architettura": {},
-  "interior": {},
+  "home": {
+    "01": {
+      "sha256": "502e6e28d05223f7969321cf75bc6735af78ee58d3f14c113c77e98f6fef2e94",
+      "it": "Scala in legno tra pareti curve illuminate dall’alto",
+      "en": "Timber staircase between curved walls lit from above",
+      "model": "existing-reviewed"
+    },
+    "02": {
+      "sha256": "34586324866fbe9ce5185e6488c8265b90f39ab95e51587af6536cc703934673",
+      "it": "Cortile con vegetazione e pareti color ocra attraversato da una figura in movimento",
+      "en": "Courtyard with vegetation and ochre walls crossed by a figure in motion",
+      "model": "existing-reviewed"
+    },
+    "03": {
+      "sha256": "2563993fd4bd7fa4e5651dfe298894680bae4dfa0a23b967a30cda1170f1f560",
+      "it": "Shakespeare Tower al Barbican di Londra con una donna in abito rosa nella piazza",
+      "en": "Shakespeare Tower at the Barbican in London with a woman in a pink dress in the square",
+      "model": "existing-reviewed"
+    },
+    "04": {
+      "sha256": "7792f0eba932efbea2b10e1af5bc07f9cf5983d788f752bae598aed7766d91ec",
+      "it": "Interno contemporaneo con pareti color terracotta e illuminazione lineare",
+      "en": "Contemporary interior with terracotta walls and linear lighting",
+      "model": "existing-reviewed"
+    },
+    "05": {
+      "sha256": "7d3a5c90b5a7b3c5527ae2d90c19ecd3fc553a9cac4c6fb87a847db25139c520",
+      "it": "Interno con soffitto in legno, pareti materiche e un rettangolo di luce naturale",
+      "en": "Interior with a timber ceiling, textured walls and a rectangle of natural light",
+      "model": "existing-reviewed"
+    },
+    "06": {
+      "sha256": "f9d7187ee35d45ed8247979057666e2815a5da25a4d9a4c476eb44f9971f1359",
+      "it": "Diagonali di rampe e gradini in pietra al Cimitero Monumentale di Parabita",
+      "en": "Diagonal lines of stone stairs and ramps at the Monumental Cemetery of Parabita",
+      "model": "existing-reviewed"
+    },
+    "07": {
+      "sha256": "2634ce331f8f622aeba8713e42e4e685be2867f0eeae53c01a7b9e4ffff77008",
+      "it": "Terrazza con piscina dell'hotel Le Capase affacciata sulla vegetazione mediterranea e sul mare",
+      "en": "Pool terrace at Hotel Le Capase overlooking Mediterranean vegetation and the sea",
+      "model": "existing-reviewed"
+    }
+  },
+  "architettura": {
+    "10": {
+      "sha256": "a78a68633fd315f641fa559603a3fd01f7d6aee330117d54749189e3e348617a",
+      "it": "Loggia azzurra e facciata ocra ricoperta di edera a Combo Milano",
+      "en": "Blue loggia and ivy-covered ochre façade at Combo Milano",
+      "model": "existing-reviewed"
+    },
+    "11": {
+      "sha256": "ef3bc22ed018218163df59cdcc6dd9d865f3a9ea6507b78d6171169e2de1efb6",
+      "it": "Passaggio in ombra verso la corte di Palazzo Sant’Anna",
+      "en": "Shaded passage towards the courtyard at Palazzo Sant’Anna",
+      "model": "existing-reviewed"
+    },
+    "12": {
+      "sha256": "5f67c31761f4e64b5c23859d458ac58d617ed238a5a0e38d593810255927bbb2",
+      "it": "Spazio pubblico e volumi del Barbican Estate a Londra",
+      "en": "Public space and architectural volumes at the Barbican Estate in London",
+      "model": "existing-reviewed"
+    },
+    "13": {
+      "sha256": "3d557174732f4c5ed23fc9152a28cd02cd0251c6b5a953f698c3ed091c971f61",
+      "it": "Pergolato e sedute affacciati sul mare a Le Capase",
+      "en": "Pergola and seating overlooking the sea at Le Capase",
+      "model": "existing-reviewed"
+    },
+    "14": {
+      "sha256": "d3b9b3b8d9b22ed7a4305dfd620600c2e62bfd889f0d3d95d49d61bffe38c623",
+      "it": "Vista dal basso della scala di Locale con apertura curva e luce dall’alto",
+      "en": "Upward view of the staircase at Locale, with a curved opening and light from above",
+      "model": "existing-reviewed"
+    },
+    "15": {
+      "sha256": "2f422ab6413ed3883f66d38e3089032bfb7c01005caabb4e630527008d5ed278",
+      "it": "Corti in pietra e piscina di I Tre Bacili viste dall’alto",
+      "en": "Elevated view of the stone courtyards and pool at I Tre Bacili",
+      "model": "existing-reviewed"
+    },
+    "16": {
+      "sha256": "5d73fd298cc8295e9715027ba940903c80f1e486a4c9625a2aca253ecef4e6f4",
+      "it": "Corsia del magazzino di COG con scaffalature blu e arancio",
+      "en": "Warehouse aisle at COG with blue and orange storage racks",
+      "model": "existing-reviewed"
+    },
+    "17": {
+      "sha256": "8168bbb4b94c4dd98f65bc3d0c78cc5ef006d99adf16486aabcc11c58201f399",
+      "it": "Volume in laterizio sopra un edificio in pietra chiara al Portello",
+      "en": "Brick volume above a pale stone building at Portello",
+      "model": "existing-reviewed"
+    },
+    "18": {
+      "sha256": "7b76a60e071d39b90843b96fcc45dc624c5a6e301c34ff22bd42623d3552cc44",
+      "it": "Vista dalla balconata verso gli spazi espositivi di Spazio Sale",
+      "en": "View from the gallery walkway towards the exhibition spaces at Spazio Sale",
+      "model": "existing-reviewed"
+    },
+    "19": {
+      "sha256": "be3fe3257b4953f8725a4807e69c512677840d53865edece3ba30fae23df6e7f",
+      "it": "Finestre verticali su una facciata in cemento del Barbican Estate",
+      "en": "Vertical windows on a concrete façade at the Barbican Estate",
+      "model": "existing-reviewed"
+    },
+    "20": {
+      "sha256": "5a54d14a90e35a79214a00bedf5ccb8e7c93c9395aea0522299ec2a6224339b5",
+      "it": "Terrazza con sedute accanto alla facciata di Le Capase",
+      "en": "Terrace seating beside the façade at Le Capase",
+      "model": "existing-reviewed"
+    },
+    "21": {
+      "sha256": "9e02e7e96ea08e3c2f8ef3ab0bb2993492d558642de6e8f27129c3fce9f88722",
+      "it": "Edificio residenziale incorniciato da volumi bassi, con facciata in pietra e pannelli azzurri",
+      "en": "Residential building framed by lower volumes, with stone cladding and blue panels",
+      "model": "existing-reviewed"
+    },
+    "22": {
+      "sha256": "b2a3f7c1128771b3a38831afcefdb05bd403a25b1b9c051dfd1994a7c31707b3",
+      "it": "Corte in pietra di I Tre Bacili con ombre del pergolato",
+      "en": "Stone courtyard at I Tre Bacili with shadows from the pergola",
+      "model": "existing-reviewed"
+    },
+    "01": {
+      "sha256": "7204272021985ced3c64a7629f40ba7459faca6b77427e91a4f776246997c614",
+      "it": "Curva di nicchie in pietra al Cimitero Monumentale di Parabita",
+      "en": "Curving wall of stone niches at the Monumental Cemetery of Parabita",
+      "model": "existing-reviewed"
+    },
+    "02": {
+      "sha256": "cf3783642764cf098fe9794f2b2714f2e83d7cdde9cb7fe3df805661d8185355",
+      "it": "Facciata in pietra con balcone nella corte di Palazzo Sant’Anna",
+      "en": "Stone façade with a balcony in the courtyard of Palazzo Sant’Anna",
+      "model": "existing-reviewed"
+    },
+    "03": {
+      "sha256": "6979d5e16ebfdef883e80403e2e8ca15e3740dd14b664715bf8ee748e2f90c7e",
+      "it": "Dettaglio di facciate brutaliste al Barbican Estate di Londra",
+      "en": "Detail of Brutalist façades at the Barbican Estate in London",
+      "model": "existing-reviewed"
+    },
+    "04": {
+      "sha256": "05c2957a9f0dc3c24f0d4b3c45d5867aa33ee5fb315151feb422fe00059c6b5a",
+      "it": "Le Capase tra percorsi, pendio e vegetazione mediterranea",
+      "en": "Le Capase amid paths, a hillside and Mediterranean vegetation",
+      "model": "existing-reviewed"
+    },
+    "05": {
+      "sha256": "201067e459d498390f2b0fbb16ee6a50417306ecb3403f92c4ccc08d2b4663be",
+      "it": "Facciata intonacata con scala esterna e balcone a I Tre Bacili",
+      "en": "Rendered façade with an external staircase and balcony at I Tre Bacili",
+      "model": "existing-reviewed"
+    },
+    "06": {
+      "sha256": "e926c796acd640fdc2e46ed97f252cfb70fb23c4c5c08ba898781ada38d5eebc",
+      "it": "Scala elicoidale bianca con corrimano metallico, vista dall’alto a Spazio Sale",
+      "en": "White spiral staircase with a metal handrail, seen from above at Spazio Sale",
+      "model": "existing-reviewed"
+    },
+    "07": {
+      "sha256": "7182491aeb626ce6c25ffcfc0a429cb5d384929b814f912749b4e882fc7ebffb",
+      "it": "Complesso residenziale contemporaneo con balconi e terrazze, visto oltre un parco alberato",
+      "en": "Contemporary residential complex with balconies and terraces beyond a tree-lined park",
+      "model": "existing-reviewed"
+    },
+    "08": {
+      "sha256": "7720b04240ba13e917d6f73fb67dfe1365349e6342d86db4d5b321376b85861c",
+      "it": "Sala espositiva con pilastri e scale a Spazio Sale",
+      "en": "Exhibition hall with columns and stairs at Spazio Sale",
+      "model": "existing-reviewed"
+    },
+    "09": {
+      "sha256": "54dccd58eb9a6684f31645c724686a9fc0ff089d648899cfc5b7f3ddd681810d",
+      "it": "Edificio per uffici con rivestimento metallico e vetrate, visto d’angolo",
+      "en": "Corner view of a metal-clad office building with glazed façades",
+      "model": "existing-reviewed"
+    }
+  },
+  "interior": {
+    "10": {
+      "sha256": "2161dc8a46efe32d116521b4529c13c67a00da7c273c085ad79ece0cc4c7905b",
+      "it": "Salone a Copertino con pavimento rosso e finestre laterali",
+      "en": "Reception room in Copertino with red flooring and windows along one side",
+      "model": "existing-reviewed"
+    },
+    "11": {
+      "sha256": "e10f424f68101f47c188edd7c8f82cf12104c70c0cdf2965b7724e27d043feec",
+      "it": "Lampade sferiche e struttura a vista in un interno contemporaneo",
+      "en": "Spherical lights and exposed structure in a contemporary interior",
+      "model": "existing-reviewed"
+    },
+    "12": {
+      "sha256": "3ea682a12f9f191d5b79c6e251200488a550f265578fee70246f0f0a5eb5df2d",
+      "it": "Vano doccia di I Tre Bacili illuminato da un lucernario",
+      "en": "Shower at I Tre Bacili lit by a skylight",
+      "model": "existing-reviewed"
+    },
+    "13": {
+      "sha256": "bb13e59e03cb87a72cb0f193f9ec19bcd3bfcfbdbc4e0a9ee653a4b11d4c7a68",
+      "it": "Piscina interna illuminata dall’alto tra pareti in pietra a Palazzo Sant’Anna",
+      "en": "Indoor pool lit from above between stone walls at Palazzo Sant’Anna",
+      "model": "existing-reviewed"
+    },
+    "14": {
+      "sha256": "3cb2b4cb645f91dd1f7ec8232df39b156f3cace9948bb2116f705460a9c5fe18",
+      "it": "Sala esterna di Al Verde con tavoli all’ombra di un pergolato",
+      "en": "Outdoor dining area at Al Verde with tables shaded by a pergola",
+      "model": "existing-reviewed"
+    },
+    "15": {
+      "sha256": "58bd09fa2cb341cc7cc0c4cc500a24c66b4f8394ed8128554d0b5dbfec3b4bce",
+      "it": "Cucina di Ciripasca Guest House con pensili in legno e basi grigie",
+      "en": "Kitchen at Ciripasca Guest House with timber wall units and grey cabinets",
+      "model": "existing-reviewed"
+    },
+    "16": {
+      "sha256": "002450289a8f708d0cb0e1e7b933f99c865507efaab65514b12cc68a2b53431c",
+      "it": "Angolo di I Tre Bacili con seduta bassa e luce laterale",
+      "en": "Seating corner at I Tre Bacili with low furniture and side light",
+      "model": "existing-reviewed"
+    },
+    "17": {
+      "sha256": "0a39260033b30cf76faed1f825099da59888388c859dfac182287cdc5dad5f91",
+      "it": "Camera del Pollicastro Boutique Hotel con scala diagonale e luce calda",
+      "en": "Room at Pollicastro Boutique Hotel with a diagonal staircase and warm light",
+      "model": "existing-reviewed"
+    },
+    "18": {
+      "sha256": "40e0a421ecfd7542d111e12d5d83ebb15813fdf00d54ff2f1555945357be324e",
+      "it": "Porta in legno aperta sul cortile di Al Verde, con vegetazione in controluce",
+      "en": "Timber door opening towards the courtyard at Al Verde, with backlit greenery",
+      "model": "existing-reviewed"
+    },
+    "19": {
+      "sha256": "2b24cb0497fd513720d3bf354f4df8260c0be08d6e91012b80b69c5124d5ebd8",
+      "it": "Camera dai toni chiari con porta vetrata, specchio, nicchie e arredi in legno",
+      "en": "Light-toned bedroom with a glazed door, mirror, niches and wooden furniture",
+      "model": "existing-reviewed"
+    },
+    "20": {
+      "sha256": "9e06674db48c75776c8b6336c76e5c8456381753a494cce4c2e73bb395be826b",
+      "it": "Incontro tra soffitto in legno e finestra nel progetto COIMP",
+      "en": "Junction between the timber ceiling and window in the COIMP project",
+      "model": "existing-reviewed"
+    },
+    "21": {
+      "sha256": "b99f570d6be4c2ada68d160053b63377604d61a89cd52ecee3985227fc1f9883",
+      "it": "Loggia di Villa Raffaella con colonne, sedute e vista sul mare",
+      "en": "Villa Raffaella’s loggia with columns, seating and a view of the sea",
+      "model": "existing-reviewed"
+    },
+    "22": {
+      "sha256": "cae87f4148fe7d987e2b465dc42a3541aa5b70045e0ab6d4205cfba5a2755b9f",
+      "it": "Grande finestra ad arco con sedute affacciate sul verde",
+      "en": "Large arched window with seating overlooking greenery",
+      "model": "existing-reviewed"
+    },
+    "23": {
+      "sha256": "2e0ec54825209a997be23940a79028a21e607a817d43b237e3aa967c17bc4799",
+      "it": "Camera dai toni chiari con letto, panca in legno, nicchie e grandi archi intonacati",
+      "en": "Light-toned bedroom with a bed, wooden bench, niches and broad plastered arches",
+      "model": "existing-reviewed"
+    },
+    "24": {
+      "sha256": "157524498dcfd30db85d70779acf3eed2e4ff8d22b1188252533f8b9cc9e99f5",
+      "it": "Sala da pranzo tra archi in pietra a Palazzo Sant’Anna",
+      "en": "Dining room framed by stone arches at Palazzo Sant’Anna",
+      "model": "existing-reviewed"
+    },
+    "01": {
+      "sha256": "18ca12933f063da119fce965ca1ab9fc8eee7343859ae1cba90afb59c4901316",
+      "it": "Sala di Combo Milano con sedute e vetrate affacciate sul verde",
+      "en": "Dining room at Combo Milano with seating and glazing facing greenery",
+      "model": "existing-reviewed"
+    },
+    "02": {
+      "sha256": "e1d6f3d001be5f065375a5e458aa1e44e74ac76a7b169eda47fe8955f8a8096c",
+      "it": "Sala d’ingresso con volte bianche e pilastri in pietra a Palazzo Sant’Anna",
+      "en": "Entrance hall with white vaults and stone pillars at Palazzo Sant’Anna",
+      "model": "existing-reviewed"
+    },
+    "03": {
+      "sha256": "82948c2a5ba35d3d1e86fb653885b6781edb70b662cedf6ba2f49a97ba80db22",
+      "it": "Sala di Al Verde con volta, finestra in asse e pavimento in cementine",
+      "en": "Dining room at Al Verde with a vaulted ceiling, central window and patterned floor tiles",
+      "model": "existing-reviewed"
+    },
+    "04": {
+      "sha256": "04a7b51f62b343c51165792b8a72a404016e21138e43f5aa06ffb80df11bd7c9",
+      "it": "Vetrata ogivale tra la zona seduta e la corte di I Tre Bacili",
+      "en": "Pointed glazed opening between the seating area and courtyard at I Tre Bacili",
+      "model": "existing-reviewed"
+    },
+    "05": {
+      "sha256": "654a61bd14704ee299e465b17754562902332d36dfd5c4ccd5209aff880059b9",
+      "it": "Banco curvo davanti a un arco in pietra al Pollicastro Boutique Hotel",
+      "en": "Curved bar in front of a stone arch at Pollicastro Boutique Hotel",
+      "model": "existing-reviewed"
+    },
+    "06": {
+      "sha256": "d83350f6352d6bd2b29b228d744b8ef194ad8502fb8363bd5eaf09d5dd9cc16e",
+      "it": "Raccordo a pavimento tra intonaco e legno nel progetto COIMP",
+      "en": "Floor junction between plaster and timber in the COIMP project",
+      "model": "existing-reviewed"
+    },
+    "07": {
+      "sha256": "7b6cf3f719bd63cb92099b5228c8f3a1bc43591be99a24a477371b79649f2a6f",
+      "it": "Ingresso del bar di Villa Raffaella con porta azzurra e pavimento decorato",
+      "en": "Entrance to Villa Raffaella’s bar with a blue door and patterned floor",
+      "model": "existing-reviewed"
+    },
+    "08": {
+      "sha256": "d5cf1cf63c69e824382e7111776350696d814dd6d7d0925b28c40345f3f104cd",
+      "it": "Vaso nero e bianco in una nicchia tra pareti intonacate e profili curvi",
+      "en": "Black-and-white vase in a niche between plastered walls and curved profiles",
+      "model": "existing-reviewed"
+    },
+    "09": {
+      "sha256": "7247d947b7ee31c11f6d694e2c85b6a6bb1c06900ef6024264d68e023cc8220a",
+      "it": "Sala espositiva con pareti chiare e scala in fondo a Spazio Sale",
+      "en": "Light-walled exhibition room with a staircase beyond at Spazio Sale",
+      "model": "existing-reviewed"
+    }
+  },
   "personale": {
     "01": {
       "sha256": "79d8496a1d07c475a9ad81195e43b55ccee003b036fd3c8eb3202b04e53b5112",
